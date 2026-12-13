@@ -1,0 +1,4 @@
+ô có close ở cả hai nguồn: 1020585; chỉ prices.csv: 0; chỉ VCI: 222148
+P/close_vci: median=1.0000, tỉ lệ ô |tỉ-1000|<1e-3*1000: 0.0000
+volume cũ/mới: tỉ lệ ô bằng nhau 0.6972
+ô vi phạm low<=min(o,c), max(o,c)<=high: 4576
